@@ -1,0 +1,11 @@
+# Ocultar claves locales
+.env
+
+# Ocultar caché de python y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ocultar base de datos temporal si se desea recrear (opcional)
+# maquinaria.db
